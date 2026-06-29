@@ -12,9 +12,6 @@
 
 > A production-ready, AI-powered Learning Management System connecting students with educators — featuring dual dashboards, Google OAuth, Razorpay payments, Gemini-powered smart search, and real-time course management. Built with the **MERN Stack**.
 
-🚀 **Live Demo:** _Coming Soon_
-🐙 **GitHub:** _Coming Soon_
-
 ---
 
 ## 📌 Table of Contents
